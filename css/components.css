@@ -216,7 +216,63 @@ body, p, span, div, a, button, input, textarea, select, label, li, td, th {
   color: var(--brown-2);
 }
 
+
 .btn-carrinho {
+  background: linear-gradient(90deg, var(--accent-yellow), var(--accent-yellow-2));
+	color: white;
+  width: 90%;
+	padding: 0.7em;
+	border: none;
+	border-radius: 10em;
+  justify-content: center;
+  font-family: "Nunito", sans-serif;
+  color: var(--brown);
+  font-size: 16px;
+	text-transform: uppercase;
+	letter-spacing: .15em;
+	outline: none;
+	cursor: pointer;
+	transition: all .5s cubic-bezier(0.215, 0.61, 0.355, 1);;
+	text-shadow:  0 1px hsl(0, 0%, 80%),
+								0 2px hsl(0, 0%, 78%),
+								0 3px hsl(0, 0%, 75%),
+								0 3px 5px hsl(0, 0%, 0%, .4),
+								0 4px 20px hsl(0, 0%, 0%, .35);
+	box-shadow: 0 1px hsl(0, 100%, 75%),
+							0 2px hsl(0, 100%, 69%),
+							0 3px hsl(0, 100%, 68%),
+							0 4px hsl(0, 100%, 68%),
+							0 5px hsl(0, 100%, 68%),
+							0 6px hsl(0, 100%, 68%),
+							0 7px hsl(0, 100%, 68%),
+							0 8px hsl(0, 100%, 68%),
+							0 9px hsl(0, 100%, 68%),
+							0 10px hsl(0, 100%, 68%),
+							0 11px hsl(0, 100%, 68%),
+							0 12px hsl(0, 100%, 68%),
+							0 13px hsl(0, 100%, 68%),
+							0 14px hsl(0, 100%, 68%),
+							0 15px hsl(0, 100%, 68%),
+							0 16px hsl(0, 100%, 68%),
+							0 17px hsl(0, 100%, 68%),
+							0 18px hsl(0, 100%, 68%),
+							0 19px hsl(0, 100%, 68%),
+							0 20px hsl(0, 100%, 68%),
+							0 21px hsl(0, 100%, 68%),
+							0 22px hsl(0, 100%, 68%),
+							0 23px hsl(0, 100%, 68%),
+		
+							0 23px 10px hsla(0, 0%, 0%, .8),
+							0 25px 50px hsla(0, 0%, 0%, .5);
+	&:hover {
+		background: hsl(0, 100%, 72%);
+		box-shadow: none;
+		text-shadow: none;
+		transform: translateY(25px);
+	}
+}
+
+/* .btn-carrinho {
   width: 100%;
   background: linear-gradient(90deg, var(--accent-yellow), var(--accent-yellow-2));
   border: none;
@@ -231,7 +287,6 @@ body, p, span, div, a, button, input, textarea, select, label, li, td, th {
   font-weight: 800;
   color: var(--brown);
   font-size: 16px;
-  transition: background var(--transition), box-shadow var(--transition), transform 0.2s ease;
 }
 
 .btn-carrinho i {
@@ -242,7 +297,7 @@ body, p, span, div, a, button, input, textarea, select, label, li, td, th {
   background: linear-gradient(145deg, #ffeab4, #ffdf91);
   box-shadow: 0 0 12px rgba(255, 200, 100, 0.4);
   transform: scale(1.02);
-}
+} */
 
 .modal-overlay {
   position: fixed;
@@ -626,7 +681,7 @@ body, p, span, div, a, button, input, textarea, select, label, li, td, th {
   .modal-content {
     flex-direction: column;
     width: 95%;
-    max-width: 420px;
+    min-height: 480px;
     height: auto;
     max-height: 95vh;
     padding: 20px;
@@ -667,11 +722,47 @@ body, p, span, div, a, button, input, textarea, select, label, li, td, th {
 
   .modal-title {
     font-size: 22px;
+    order: 1;
+    margin-top: 0;
+  }
+
+  .modal-subtitulo {
+    order: 2;
   }
 
   .modal-description {
     font-size: 14px;
+    margin-top: 10px;
+    order: 3;
+  }
+
+  .modal-peso {
+    order: 4;
+    margin-top: 8px;
+  }
+
+  .modal-price {
+    order: 5;
+    font-size: 18px;
+    margin-top: 10px;
+  }
+
+  .modal-total {
+    order: 6;
+    font-size: 18px;
     margin-top: 5px;
+  }
+
+  .modal-quantity {
+    padding: 5px 10px;
+    scale: 0.9;
+    order: 8;
+  }
+
+  .modal-actions {
+    width: 100%;
+    order: 9;
+    margin-top: 0;
   }
 
   .modal-bottom-row {
@@ -689,17 +780,6 @@ body, p, span, div, a, button, input, textarea, select, label, li, td, th {
 
   .modal-price, .modal-total {
     font-size: 18px;
-  }
-
-  .modal-quantity {
-    padding: 5px 10px;
-    scale: 0.9;
-  }
-
-  .modal-actions {
-    width: 100%;
-    margin-top: 10px;
-    order: 5;
   }
 
   .btn-add {

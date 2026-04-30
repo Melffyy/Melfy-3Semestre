@@ -85,7 +85,7 @@ async function fetchProdutos(params = "") {
             </div>
           </div>
           <div class="p-4 pt-0 card-button">
-            <button class="w-full py-2 bg-cosy-brown-600 hover:bg-cosy-brown-700 text-white rounded-lg font-bold transition-colors flex items-center justify-center btn-add-carrinho" data-id="${produto.id_produto}">
+            <button class="w-full py-2 bg-gradient-to-r from-mellow-yellow-800 to-mellow-yellow-900 hover:bg-cosy-brown-700 text-white rounded-lg font-bold transition-colors flex items-center justify-center btn-add-carrinho" data-id="${produto.id_produto}">
               <i class="fas fa-shopping-bag mr-2"></i> Adicionar ao carrinho
             </button>
           </div>
