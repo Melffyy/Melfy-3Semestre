@@ -1,4 +1,4 @@
-import { openModal, adicionarNaSacola } from '../modal.js';
+import { openModal, adicionarNaSacola } from '../modalProduto.js';
 import { filtrarProdutos } from '../pesquisa.js';
 
 document.addEventListener("DOMContentLoaded", function () {

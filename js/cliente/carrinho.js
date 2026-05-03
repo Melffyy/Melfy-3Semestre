@@ -1,5 +1,5 @@
 import { rotasCliente } from "../rotas.js";
-import { openModal, adicionarNaSacola } from "../modal.js";
+import { openModal, adicionarNaSacola } from "../modalProduto.js";
 
 // ============================================================
 // API URL
